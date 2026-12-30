@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 952 201" role="img" aria-labelledby="title desc">
+  <title id="title">One wired interruption, timed on the phone</title>
+  <desc id="desc">Each vertical stroke is a committed token. Five shared tokens precede a gap of 660.336 ms. Eleven local tokens follow.</desc>
+  <rect width="952" height="201" rx="14" fill="#101d31"/>
+  <g font-family="system-ui, sans-serif" font-size="20" font-weight="600">
+    <text x="47" y="48" fill="#53e2c2">5 shared</text>
+    <text x="399.77" y="48" text-anchor="middle" fill="#ffffff">660.336 ms gap</text>
+    <text x="906" y="48" text-anchor="end" fill="#96baff">11 local</text>
+  </g>
+  <path d="M122.43 87v-12H677.11v12" stroke="#a0afc5" stroke-width="1.5" fill="none"/>
+  <path d="M50 118H902.31" stroke="#617289" stroke-width="1.5"/>
+  <path d="M50.00 100v36" stroke="#53e2c2" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M62.52 100v36" stroke="#53e2c2" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M89.28 100v36" stroke="#53e2c2" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M99.41 100v36" stroke="#53e2c2" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M122.43 100v36" stroke="#53e2c2" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M677.11 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M743.99 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M781.08 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M796.69 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M809.76 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M823.30 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M836.62 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M850.23 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M869.44 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M882.98 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M902.31 100v36" stroke="#96baff" stroke-width="3.6" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif" font-size="16" fill="#c6d2e5">
+    <text x="47" y="175">0 ms</text>
+    <text x="476" y="175" text-anchor="middle">Time since the first token</text>
+    <text x="906" y="175" text-anchor="end">1,014.65 ms</text>
+  </g>
+</svg>
